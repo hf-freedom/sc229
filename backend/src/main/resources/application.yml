@@ -1,0 +1,10 @@
+server:
+  port: 8006
+
+spring:
+  application:
+    name: production-scheduler
+
+logging:
+  level:
+    com.production.scheduler: DEBUG
